@@ -1,34 +1,169 @@
-# Gradle files
-.gradle/
-build/
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
 
-# Local configuration file (sdk path, etc)
-local.properties
+  <title>Wreapper for Bubble AM</title>
 
-# Log/OS Files
-*.log
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #111827, #1e3a8a);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+    .container {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+    }
 
-# Keystore files
-*.jks
-*.keystore
+    .logo {
+      width: 110px;
+      height: 110px;
+      margin: 0 auto 20px;
+      border-radius: 25px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      font-weight: bold;
+      box-shadow: 0 15px 40px rgba(0,0,0,.35);
+    }
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+    h1 {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
 
-# Android Profiling
-*.hprof
+    .subtitle {
+      color: #cbd5e1;
+      margin-bottom: 30px;
+      font-size: 15px;
+    }
+
+    .card {
+      background: rgba(255,255,255,.10);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 20px 50px rgba(0,0,0,.25);
+    }
+
+    .play-button {
+      display: block;
+      width: 100%;
+      padding: 17px;
+      border: none;
+      border-radius: 14px;
+      background: #22c55e;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: .2s;
+    }
+
+    .play-button:hover {
+      background: #16a34a;
+      transform: translateY(-2px);
+    }
+
+    .download-button {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin-top: 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.25);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      background: rgba(255,255,255,.08);
+    }
+
+    .download-button:hover {
+      background: rgba(255,255,255,.15);
+    }
+
+    .info {
+      margin-top: 22px;
+      color: #cbd5e1;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 25px;
+      color: #94a3b8;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="logo">
+      BA
+    </div>
+
+    <h1>Wreapper for Bubble AM</h1>
+
+    <p class="subtitle">
+      Game / App Wrapper
+    </p>
+
+    <div class="card">
+
+      <!-- GANTI URL GAME DI BAWAH -->
+      <a
+        class="play-button"
+        href="game/index.html"
+      >
+        ▶ PLAY / MAIN
+      </a>
+
+      <!-- GANTI NAMA FILE APK JIKA SUDAH ADA -->
+      <a
+        class="download-button"
+        href="Bubble-AM.apk"
+        download
+      >
+        📥 DOWNLOAD APK
+      </a>
+
+      <p class="info">
+        Jalankan Bubble AM langsung melalui browser
+        atau download versi APK untuk dimainkan di Android.
+      </p>
+
+    </div>
+
+    <footer>
+      © 2026 Wreapper for Bubble AM
+    </footer>
+
+  </main>
+
+</body>
+</html>
+```
